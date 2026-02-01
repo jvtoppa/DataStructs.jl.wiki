@@ -1,0 +1,1 @@
+This is a page dedicated to the documentation of the Stack. (WIP)
